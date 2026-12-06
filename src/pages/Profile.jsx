@@ -102,7 +102,7 @@ const Profile = () => {
               <div className="profile-box">
                 <div className="profile-left">
                   <div className={'avatar user-level-bg level-'+user.level}>
-                    <img src={user.avatar} alt={`${user.display_name}'s Avatar`}/>
+                    <img src={user.twitch_avatar || user.profile_image_url} alt={`${user.display_name}'s Avatar`}/>
                   </div>
                   <ExpProgressBar level={user.level} progress={user.level_progress} />
                   <p>
